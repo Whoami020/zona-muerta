@@ -1,0 +1,6 @@
+{
+  "name": "Zona Muerta",
+  "description": "Videojuego retro de zombies para PC con gráficos pixel art y modo cooperativo en línea hasta 4 jugadores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

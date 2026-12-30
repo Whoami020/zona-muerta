@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0c1017;
+    font-family: 'IBM Plex Mono', monospace;
+    overscroll-behavior: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+  }
+}
+
+.zm-touch-none {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+@keyframes zm-toast-in {
+  0% {
+    opacity: 0;
+    transform: translateX(48px) scale(0.92);
+  }
+  55% {
+    opacity: 1;
+    transform: translateX(-6px) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes zm-shimmer {
+  0% {
+    transform: translateX(-140%) skewX(-24deg);
+  }
+  100% {
+    transform: translateX(260%) skewX(-24deg);
+  }
+}
+
+@keyframes zm-countdown {
+  0% {
+    transform: scaleX(1);
+  }
+  100% {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes zm-level-banner {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -28px) scale(0.76);
+  }
+  12% {
+    opacity: 1;
+    transform: translate(-50%, 4px) scale(1.06);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+  82% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -18px) scale(0.94);
+  }
+}
+
+@keyframes zm-edge-flash {
+  0% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes zm-claim-pop {
+  0% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+  35% {
+    transform: scale(1.04);
+    filter: brightness(1.45);
+  }
+  100% {
+    transform: scale(1);
+    filter: brightness(1);
+  }
+}
+
+.zm-animate-toast-in {
+  animation: zm-toast-in 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.zm-animate-shimmer {
+  animation: zm-shimmer 1.15s ease-out 0.12s forwards;
+}
+
+.zm-animate-countdown {
+  transform-origin: left center;
+  animation: zm-countdown 3.8s linear forwards;
+}
+
+.zm-animate-level-banner {
+  animation: zm-level-banner 3.1s cubic-bezier(0.2, 0.9, 0.25, 1) forwards;
+}
+
+.zm-animate-edge-flash {
+  animation: zm-edge-flash 0.55s ease-out forwards;
+}
+
+.zm-animate-claim-pop {
+  animation: zm-claim-pop 0.45s ease-out;
+}
