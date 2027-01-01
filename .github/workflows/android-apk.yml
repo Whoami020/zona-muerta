@@ -30,14 +30,14 @@ jobs:
           packages: 'platform-tools cmdline-tools;latest'
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build mobile web bundle
         run: npm run build
 
       - name: Add Android platform (Capacitor)
         run: |
-          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npm install @capacitor/core @capacitor/cli @capacitor/android --legacy-peer-deps
           npx cap init "Zona Muerta" "com.aistudio.zonamuerta" --web-dir=dist || true
           npx cap add android || true
 
